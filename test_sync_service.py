@@ -21,7 +21,7 @@ def test_simpan_lokal_status_nol():
     conn = sqlite3.connect(TEST_DB)
     row = conn.execute("SELECT nama_item, harga, synced FROM transaksi").fetchone()
     conn.close()
-    assert row == ("Modul ESP32", 75000.0, 1)
+    assert row == ("Modul ESP32", 75000.0, 0)
 
 
 def test_tolak_input_tidak_valid():
